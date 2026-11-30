@@ -17,7 +17,7 @@ public:
     matrix(matrix& m);
     ~matrix(void);
 
-    void alokuj(int n);
+    matrix& alokuj(int n);
     void wstaw(int x, int y, int wartosc);
     int pokaz(int x, int y) const;
     void dowroc(void);
