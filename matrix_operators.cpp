@@ -126,6 +126,47 @@ matrix matrix::operator--(int) {
     return previous;
 }
 
+matrix& matrix::operator+=(const matrix& m) {
+    if (n != m.n) {
+        throw std::invalid_argument("Matrix dimensions must match for addition");
+    }
+
+    for (int i = 0; i < n * n; ++i) {
+        data[i] += m.data[i];
+    }
+    return *this;
+}
+
+matrix& matrix::operator-=(const matrix& m) {
+    if (n != m.n) {
+        throw std::invalid_argument("Matrix dimensions must match for subtraction");
+    }
+
+    for (int i = 0; i < n * n; ++i) {
+        data[i] -= m.data[i];
+    }
+    return *this;
+}
+
+matrix& matrix::operator*=(const matrix& m) {
+    if (n != m.n) {
+        throw std::invalid_argument("Matrix dimensions must match for multiplication");
+    }
+
+    std::unique_ptr<int[]> result_data(new int[n * n]());
+    for (int row = 0; row < n; ++row) {
+        for (int column = 0; column < n; ++column) {
+            for (int k = 0; k < n; ++k) {
+                result_data[row * n + column] += data[row * n + k] * m.data[k * n + column];
+            }
+        }
+    }
+    for (int i = 0; i < n * n; ++i) {
+        data[i] = result_data[i];
+    }
+    return *this;
+}
+
 matrix& matrix::operator+=(int a) {
     for (int i = 0; i < n * n; ++i) {
         data[i] += a;

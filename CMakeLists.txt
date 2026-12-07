@@ -9,6 +9,12 @@ add_executable(MatrixProject
     matrix_operators.cpp
 )
 
+configure_file(
+    "${CMAKE_CURRENT_SOURCE_DIR}/macierz30.txt"
+    "${CMAKE_CURRENT_BINARY_DIR}/macierz30.txt"
+    COPYONLY
+)
+
 set_target_properties(MatrixProject PROPERTIES
     CXX_STANDARD 17
     CXX_STANDARD_REQUIRED ON
