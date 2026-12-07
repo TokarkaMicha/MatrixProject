@@ -78,3 +78,126 @@ matrix matrix::operator-(int a) const {
 
     return result;
 }
+
+matrix operator+(int x, const matrix& m) {
+    matrix result(m.n);
+    for (int i = 0; i < m.n * m.n; ++i) {
+        result.data[i] = x + m.data[i];
+    }
+
+    return result;
+}
+
+matrix operator*(int x, const matrix& m) {
+    matrix result(m.n);
+    for (int i = 0; i < m.n * m.n; ++i) {
+        result.data[i] = x * m.data[i];
+    }
+
+    return result;
+}
+
+matrix operator-(int x, const matrix& m) {
+    matrix result(m.n);
+    for (int i = 0; i < m.n * m.n; ++i) {
+        result.data[i] = x - m.data[i];
+    }
+
+    return result;
+}
+
+matrix matrix::operator++(int) {
+    matrix previous(n);
+    for (int i = 0; i < n * n; ++i) {
+        previous.data[i] = data[i];
+        ++data[i];
+    }
+
+    return previous;
+}
+
+matrix matrix::operator--(int) {
+    matrix previous(n);
+    for (int i = 0; i < n * n; ++i) {
+        previous.data[i] = data[i];
+        --data[i];
+    }
+
+    return previous;
+}
+
+matrix& matrix::operator+=(int a) {
+    for (int i = 0; i < n * n; ++i) {
+        data[i] += a;
+    }
+
+    return *this;
+}
+
+matrix& matrix::operator-=(int a) {
+    for (int i = 0; i < n * n; ++i) {
+        data[i] -= a;
+    }
+
+    return *this;
+}
+
+matrix& matrix::operator*=(int a) {
+    for (int i = 0; i < n * n; ++i) {
+        data[i] *= a;
+    }
+
+    return *this;
+}
+
+matrix matrix::operator()(double a) const {
+    matrix result(n);
+    const int value = static_cast<int>(a);
+    for (int i = 0; i < n * n; ++i) {
+        result.data[i] = data[i] + value;
+    }
+
+    return result;
+}
+
+bool matrix::operator==(const matrix& m) const {
+    if (n != m.n) {
+        return false;
+    }
+
+    for (int i = 0; i < n * n; ++i) {
+        if (data[i] != m.data[i]) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+bool matrix::operator>(const matrix& m) const {
+    if (n != m.n) {
+        return false;
+    }
+
+    for (int i = 0; i < n * n; ++i) {
+        if (data[i] <= m.data[i]) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+bool matrix::operator<(const matrix& m) const {
+    if (n != m.n) {
+        return false;
+    }
+
+    for (int i = 0; i < n * n; ++i) {
+        if (data[i] >= m.data[i]) {
+            return false;
+        }
+    }
+
+    return true;
+}

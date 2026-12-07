@@ -47,6 +47,9 @@ public:
     matrix& operator+=(const matrix& m);
     matrix& operator-=(const matrix& m);
     matrix& operator*=(const matrix& m);
+    matrix& operator+=(int a);
+    matrix& operator-=(int a);
+    matrix& operator*=(int a);
     matrix operator()(double x) const;
 
     friend std::ostream& operator<<(std::ostream& os, const matrix& m);
