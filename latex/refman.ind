@@ -1,0 +1,92 @@
+\begin{theindex}
+
+  \item {alokuj}
+    \subitem {matrix}, \hyperpage{9}
+
+  \indexspace
+
+  \item {diagonalna}
+    \subitem {matrix}, \hyperpage{10}
+  \item {diagonalna\_k}
+    \subitem {matrix}, \hyperpage{10}
+
+  \indexspace
+
+  \item {kolumna}
+    \subitem {matrix}, \hyperpage{10}
+
+  \indexspace
+
+  \item {losuj}
+    \subitem {matrix}, \hyperpage{10}
+
+  \indexspace
+
+  \item {matrix}, \hyperpage{7}
+    \subitem {alokuj}, \hyperpage{9}
+    \subitem {diagonalna}, \hyperpage{10}
+    \subitem {diagonalna\_k}, \hyperpage{10}
+    \subitem {kolumna}, \hyperpage{10}
+    \subitem {losuj}, \hyperpage{10}
+    \subitem {matrix}, \hyperpage{9}
+    \subitem {operator$<$}, \hyperpage{15}
+    \subitem {operator$<$$<$}, \hyperpage{18}
+    \subitem {operator$>$}, \hyperpage{16}
+    \subitem {operator()}, \hyperpage{11}
+    \subitem {operator+}, \hyperpage{12, 13}, \hyperpage{17}
+    \subitem {operator++}, \hyperpage{13}
+    \subitem {operator+=}, \hyperpage{13, 14}
+    \subitem {operator-\/}, \hyperpage{14}, \hyperpage{18}
+    \subitem {operator-\/-\/}, \hyperpage{14}
+    \subitem {operator-\/=}, \hyperpage{14, 15}
+    \subitem {operator==}, \hyperpage{15}
+    \subitem {operator\texorpdfstring{$\ast$}{*}}, \hyperpage{11}, 
+		\hyperpage{17}
+    \subitem {operator\texorpdfstring{$\ast$}{*}=}, \hyperpage{12}
+    \subitem {pokaz}, \hyperpage{16}
+    \subitem {wiersz}, \hyperpage{16}
+    \subitem {wstaw}, \hyperpage{17}
+  \item {MatrixProject}, \hyperpage{1}
+
+  \indexspace
+
+  \item {operator$<$}
+    \subitem {matrix}, \hyperpage{15}
+  \item {operator$<$$<$}
+    \subitem {matrix}, \hyperpage{18}
+  \item {operator$>$}
+    \subitem {matrix}, \hyperpage{16}
+  \item {operator()}
+    \subitem {matrix}, \hyperpage{11}
+  \item {operator+}
+    \subitem {matrix}, \hyperpage{12, 13}, \hyperpage{17}
+  \item {operator++}
+    \subitem {matrix}, \hyperpage{13}
+  \item {operator+=}
+    \subitem {matrix}, \hyperpage{13, 14}
+  \item {operator-\/}
+    \subitem {matrix}, \hyperpage{14}, \hyperpage{18}
+  \item {operator-\/-\/}
+    \subitem {matrix}, \hyperpage{14}
+  \item {operator-\/=}
+    \subitem {matrix}, \hyperpage{14, 15}
+  \item {operator==}
+    \subitem {matrix}, \hyperpage{15}
+  \item {operator\texorpdfstring{$\ast$}{*}}
+    \subitem {matrix}, \hyperpage{11}, \hyperpage{17}
+  \item {operator\texorpdfstring{$\ast$}{*}=}
+    \subitem {matrix}, \hyperpage{12}
+
+  \indexspace
+
+  \item {pokaz}
+    \subitem {matrix}, \hyperpage{16}
+
+  \indexspace
+
+  \item {wiersz}
+    \subitem {matrix}, \hyperpage{16}
+  \item {wstaw}
+    \subitem {matrix}, \hyperpage{17}
+
+\end{theindex}

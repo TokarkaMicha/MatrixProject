@@ -1,0 +1,67 @@
+\doxysection{matrix.\+h}
+\hypertarget{matrix_8h_source}{}\label{matrix_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MATRIX\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MATRIX\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <iosfwd>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmatrix}{matrix}}\ \{}
+\DoxyCodeLine{00008\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{int}\ n;}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{int}\ allocated\_size;}
+\DoxyCodeLine{00014\ \ \ \ \ std::unique\_ptr<int[]>\ data;}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classmatrix_a85978e41fe0877b998858c90f9476e14}{matrix}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{classmatrix_a85978e41fe0877b998858c90f9476e14}{matrix}}(\textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{classmatrix_a85978e41fe0877b998858c90f9476e14}{matrix}}(\textcolor{keywordtype}{int}\ n,\ \textcolor{keywordtype}{int}*\ t);}
+\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{classmatrix_a85978e41fe0877b998858c90f9476e14}{matrix}}(\mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00036\ \ \ \ \ \mbox{\hyperlink{classmatrix_af888c11d72f0734e98744598c0150ae6}{\string~matrix}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a7b944bf7f5476dace7ef21b5701fca36}{alokuj}}(\textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_aeb8b0df24b17b80a2e32cf97fe570e46}{wstaw}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y,\ \textcolor{keywordtype}{int}\ wartosc);}
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classmatrix_ad4bb5dc56be4065e23c1d7a52f9a649f}{pokaz}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_ad019271429e225e13f8fa578ddcac455}{dowroc}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a19ae112cfe28186e67470e59165d5267}{losuj}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a19ae112cfe28186e67470e59165d5267}{losuj}}(\textcolor{keywordtype}{int}\ x);}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_af21034ecfb9250d4b71b23c2f0eb3823}{diagonalna}}(\textcolor{keywordtype}{int}*\ t);}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a1f19b373ea8f5aabcef92374a7d50ebd}{diagonalna\_k}}(\textcolor{keywordtype}{int}\ k,\ \textcolor{keywordtype}{int}*\ t);}
+\DoxyCodeLine{00084\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a827ff0c33cdad8d0629d549a13816b61}{kolumna}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}*\ t);}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a005c0fb96dee97f2ffc0a57adc046705}{wiersz}}(\textcolor{keywordtype}{int}\ y,\ \textcolor{keywordtype}{int}*\ t);}
+\DoxyCodeLine{00092\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_ab5ff25f87ed6657b95377f63fbd20ddf}{przekatna}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00094\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_aa4e7ce6337a41858ad4228550231ae24}{pod\_przekatna}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00096\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a6317cbca4723d2a5b74ab5e6f77b32e8}{nad\_przekatna}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00098\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classmatrix_a657b031250e392442f621c0735e7d1fc}{szachownica}}(\textcolor{keywordtype}{void});}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00105\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_aeaa769b59ce77f92fd8094f6fabba4a1}{operator+}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00111\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_a2d2d6a8c95635fa8b617208a04bbd610}{operator*}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00117\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_aeaa769b59ce77f92fd8094f6fabba4a1}{operator+}}(\textcolor{keywordtype}{int}\ x)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00123\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_a2d2d6a8c95635fa8b617208a04bbd610}{operator*}}(\textcolor{keywordtype}{int}\ x)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00129\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_abdd5c3a4b571d4bdd36037059f9c8e05}{operator-\/}}(\textcolor{keywordtype}{int}\ x)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00137\ \ \ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_aeaa769b59ce77f92fd8094f6fabba4a1}{operator+}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_a2d2d6a8c95635fa8b617208a04bbd610}{operator*}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00151\ \ \ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_abdd5c3a4b571d4bdd36037059f9c8e05}{operator-\/}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00152\ }
+\DoxyCodeLine{00157\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_a505208fbef59c7a9a2d075b4ba6449da}{operator++}}(\textcolor{keywordtype}{int});}
+\DoxyCodeLine{00162\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_a9cbc4d144ce75ee232dfd06891f23f5a}{operator-\/-\/}}(\textcolor{keywordtype}{int});}
+\DoxyCodeLine{00168\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a132bff99cf8c00d89aa9cf26e09f5f7a}{operator+=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00174\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a31489ca69274590219dbe5e382e7d70f}{operator-\/=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00180\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a9889b6926e3c42bafe078e63c659e84d}{operator*=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00186\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a132bff99cf8c00d89aa9cf26e09f5f7a}{operator+=}}(\textcolor{keywordtype}{int}\ a);}
+\DoxyCodeLine{00192\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a31489ca69274590219dbe5e382e7d70f}{operator-\/=}}(\textcolor{keywordtype}{int}\ a);}
+\DoxyCodeLine{00198\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\&\ \mbox{\hyperlink{classmatrix_a9889b6926e3c42bafe078e63c659e84d}{operator*=}}(\textcolor{keywordtype}{int}\ a);}
+\DoxyCodeLine{00204\ \ \ \ \ \mbox{\hyperlink{classmatrix}{matrix}}\ \mbox{\hyperlink{classmatrix_ab4a966f01beb121b19ff94fa31e0e6ea}{operator()}}(\textcolor{keywordtype}{double}\ x)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00205\ }
+\DoxyCodeLine{00212\ \ \ \ \ \textcolor{keyword}{friend}\ std::ostream\&\ \mbox{\hyperlink{classmatrix_a3d61d0efa79c5e52a7a5b22bfd140571}{operator<<}}(std::ostream\&\ os,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m);}
+\DoxyCodeLine{00213\ }
+\DoxyCodeLine{00219\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classmatrix_a7300ee81b33a8e8b64ef9ab80ef362ea}{operator==}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00225\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classmatrix_aca1131395754db9c051b30ed7dfb4c9a}{operator>}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00231\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classmatrix_abe176d9d9951a3e2c0cf9333ec6c56d9}{operator<}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classmatrix}{matrix}}\&\ m)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00232\ \};}
+\DoxyCodeLine{00233\ }
+\DoxyCodeLine{00234\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
